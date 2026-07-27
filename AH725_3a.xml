@@ -1,0 +1,366 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+    <fileDesc>
+        <titleStmt>
+            <title>عقد الجمان في تاريخ أهل الزمان</title>
+            <author>بدر الدين محمود العيني</author>
+        </titleStmt>
+        <publicationStmt>
+            <p>Publication Information</p>
+        </publicationStmt>
+        <sourceDesc xml:lang="ar">
+            <listWit>
+                <witness xml:id="A">Ahmet III 2911/A17</witness>
+                <witness xml:id="B">Süleymaniye 835</witness>
+                <witness xml:id="C">Ahmet III 2912/4</witness>
+                <witness xml:id="D">Gülnüş Valide Sultan 64</witness>
+                <witness xml:id="E">Beşir Ağa 457</witness>
+                <witness xml:id="F">St. Petersburg 350/4</witness>
+            </listWit>
+        </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+        <variantEncoding location="internal" method="parallel-segmentation"/>
+    </encodingDesc>
+</teiHeader>
+<text>
+    <body xml:lang="ar">
+        <div xml:id="AH725-003">
+            <!-- div1,2などで階層化するか．年のfaslが最上位で<div1>，本文が最下位の<p>か -->
+        <p xml:id="AH725-003-000">
+            وتَمثل 
+            <app>
+                <lem wit="#A #B #D">بِقول</lem>
+                <rdg wit="#E #F">يقول</rdg>
+            </app>
+            <app>
+                <lem wit="#A #B">الشاعر</lem>
+                <rdg wit="#D #E #F"/>
+            </app>
+            : 
+            <quote source="#?">ومن لي 
+                <app>
+                    <lem wit="#A #B">بهذاك</lem>
+                    <rdg wit="#D #E #F">لهذاك</rdg>
+                </app>
+                النسيم الذي هبَّا.
+            </quote>
+            <!--　詩の引用の典拠の示し方 -->
+            ورجع كل 
+            <app>
+                <lem wit="#A #B">عن</lem>
+                <rdg wit="#D #E #F">من</rdg>
+            </app>
+            أهلها من غيّه, وجمع عيان 
+            <app>
+                <lem wit="#A #D #E #F">بغية</lem>
+                <rdg wit="#B">بعينه</rdg>
+            </app>
+            , وارتقبوا طلوع ذلك 
+            <app>
+                <lem wit="#A">الوَعد</lem>
+                <rdg wit="#B #D #E #F">الوقت</rdg>
+                </app>
+            واشراقه, إلى أن اضمحل أوان موسم الحاج وقرب 
+            <app>
+                <lem wit="#A #B #D">محاقه</lem>
+                <rdg wit="#E #F">مخافه</rdg>
+            </app>
+            فعاد كل واحد إلى فساده, ورجع الى كيده وعناده, ونهبت البلاد وملكت الشِيعة
+            <!-- シーア派やマムルーク，クルドなど集団名のタグづけ -->
+            , واستحلوا الأموال ودماء الرعيّة, واقتسموا بلادها شطرا شطرا, وملكوها سهلا ووعرًا, وقوي 
+            <persName corresp="#Bahādur_al-Ṣaqrī">بهادر 
+                <app>
+                    <lem wit="#A #B">الصَقري</lem>
+                    <rdg wit="#D">الصفري</rdg>
+                    <rdg wit="#E #F">الصغري</rdg>
+                </app>
+            </persName>
+            <app>
+                <lem wit="#A">بمن</lem>
+                <rdg wit="#B #E #F">ممن</rdg>
+                <rdg wit="#D">من</rdg>
+            </app>
+            معه من طائفة المماليك وتسلطن  بمدينة 
+            <placeName corresp="#Zābid">زَبيد</placeName>
+            وملكها وأعمالها  وضربت له سكة الذهب والفضة
+            <pb n="353a" ed="#D"/>
+            فكتبوا في الوجه الواحد 
+            <persName corresp="#Bahādur_al-Ṣaqrī">بَهادر الصَقري</persName>
+            وفي الوجه الآخر 
+            <persName corresp="#Bahādur_al-Ṣaqrī">الملك الكامل</persName>
+            وعليه
+            <pb n="2b" ed="#E"/>
+            <app>
+                <lem wit="#A">صقر</lem>
+                <rdg wit="#B #D #E #F">صفر</rdg>
+            </app>
+            وملك 
+            <persName corresp="#Ibn_Dawādār">ابن الدَوادار</persName>
+            وهو أحد 
+            <app>
+                <lem wit="#A #B #D #F">أمراء</lem>
+                <rdg wit="#E">أمر</rdg>
+            </app>
+            <placeName corresp="#Yemen">اليمن</placeName>
+            بلاد 
+            <placeName corresp="#Aden">عدن</placeName>
+            وأعمالها وملك 
+            <persName corresp="#Ibn_Shukr_al-Muʾayyadī">ابن شُكْر المؤيدي</persName>
+            وهو أحد الأمراء المؤيدية من طائفة الأكراد 
+            <placeName corresp="#Jibāl">الجبال</placeName>
+            َوأعمالها وملك 
+            <persName corresp="#Manṣūr">الملك المنصور</persName>
+            وهو عم 
+            <persName corresp="#Mujāhid">المجاهد</persName>
+            بلاد 
+            <placeName corresp="#Ḥarṣ">خرص</placeName>
+            <placeName corresp="#Mahjam">والمهجم</placeName>
+            وما حولها 
+            وملك 
+            <persName corresp="Ibn_al-Ṣulayḥī">ابن
+                <app>
+                    <lem wit="#A #B">الصُلَيْحي</lem>
+                    <rdg wit="#D">الصلحي</rdg>
+                    <rdg wit="#E #F">الصيحي</rdg>
+                </app>
+            </persName>
+            جبال الشرق من 
+            <placeName corresp="#Yemen">اليمن</placeName>
+            وحضر 
+            <persName corresp="#Ibn_al-Dawādār">ابن الدوادار</persName> 
+            <pb n="5b" ed="#B"/>
+            إلى 
+            <app>
+                <lem wit="#A #B">حصار</lem>
+                <rdg wit="#D">حضار</rdg>
+                <rdg wit="#E">احضار</rdg>
+                <rdg wit="#F">احصار</rdg>
+            </app>
+            الملك 
+            <persName corresp="#Mujāhid">المجاهد</persName>
+            وهو 
+            <placeName corresp="#Qalʿat_al-Taʿizz">بقلعة
+                <app>
+                    <lem wit="#A">تعزِ</lem>
+                    <rdg wit="#B">𐪒عز</rdg>
+                    <rdg wit="#D #E">لعز</rdg>
+                    <rdg wit="#F">العز</rdg>
+                </app>
+            </placeName>
+            ونزل 
+            <app>
+                <lem wit="#A #B #E #F">بها</lem>
+                <rdg wit="#D">لهم</rdg>
+            </app>
+            وهو في جمع كبير وشرع في عمل 
+            <app>
+                <lem wit="#A #E #F">منجنيق</lem>
+                <rdg wit="#B">مىىحنيق</rdg>
+                <rdg wit="#D">مىىحيق</rdg>
+            </app>
+            ورأى 
+            <persName corresp="#Mujāhid">المجاهد</persName>
+            ما نزل به من النوائب 
+            <app>
+                <lem wit="#A #B #E #F">وتعلقت</lem>
+                <rdg wit="#D">لعلقت</rdg>
+            </app>
+            آماله من 
+            <persName corresp="#al-Nāṣir_Muḥammad_bn_Qalāwūn">السلطان</persName> 
+            <app>
+                <lem wit="#A #B">يتقدم</lem>
+                <rdg wit="#D #E #F">عدم</rdg>
+            </app>
+            وعده فتحيل على رسل يصلون إلى 
+            <persName corresp="#al-Nāṣir_Muḥammad_bn_Qalāwūn">السلطان</persName>
+            ويشكون حاله وكتب إليه
+            <!-- 人称代名詞にもタグ付けするか -->بالتذلل والخضوع والسؤال 
+            <app>
+                <lem wit="#A">عن</lem>
+                <rdg wit="#B #D #E #F">من</rdg>
+            </app>
+            فضله بإجابته فإنه في 
+            <app>
+                <lem wit="#A #B #D #F">حصار</lem>
+                <rdg wit="#E">حضار</rdg>
+            </app>
+            ونهب أموال وهتك حريم وأن الذخائر التي تحت يده 
+            <placeName corresp="#Qalʿat_al-Taʿizz">بالقلعة</placeName>
+            جميعها أنفق في أقوام يسمّون بالساقلية ولم يغنوا عني شيئا وألزم نفسه في كتابه أنه إذا وصل العسكر من 
+            <placeName corresp="#Mecca">مكة</placeName>
+            إلى 
+            <placeName corresp="#Ḥaly_bn_Yaʿqūb">
+                <app>
+                    <lem wit="#A">حَلي</lem>
+                    <rdg wit="#B #D #E #F">علي</rdg>
+                </app>
+            بن يعقوب
+            </placeName>
+            <app>
+                <lem wit="#A">وهي</lem>
+                <rdg wit="#B #D #E #F">وهو</rdg>
+            </app>
+            أول بلاد 
+            <placeName corresp="#Yemen">اليمن</placeName>
+            وآخر أعمال 
+            <placeName corresp="#Ḥijāz">الحجاز</placeName>
+            يبعث إليهم سائرَ ما يحتاجون إليه 
+            <app>
+                <lem wit="#A">من</lem>
+                <rdg wit="#B #D #E #F"/>
+            </app>
+            الإقامات 
+            <app>
+                <lem wit="#A #B #D">والنفقات</lem>
+                <rdg wit="#E #F">البقعات</rdg>
+            </app>
+            وغيرها وعند رجوعهم يكون جمالهم موسوقة من تحف 
+            <placeName corresp="#Yemen">اليمن</placeName>
+            من الهدية وغيرها ويكون 
+            <persName corresp="#al-Nāṣir_Muḥammad_bn_Qalāwūn">للسلطان</persName>
+            خاصة جميع ما في 
+            <placeName corresp="#Qalʿat_al-Dumluwa">القلعة المعروفة بدمْلوة</placeName>
+            وأن جميع أموال ملوك 
+            <placeName corresp="#Yemen">اليمن</placeName>
+            مدخرة 
+            <placeName corresp="#Qalʿat_al-Dumluwa">بهذه القلعة</placeName>
+            وأن سائر مَن ملك 
+            <app>
+                <lem wit="#A">من</lem>
+                <rdg wit="#B #D #E #F">منهم</rdg>
+            </app>
+            أولاد 
+            <persName corresp="#Rasūl">رَسول</persName>
+            لكل واحد منهم ذخيرة 
+            <placeName corresp="#Qalʿat_al-Dumluwa">بهذه القلعة</placeName>
+            وفيها من اللؤلؤ والجوهر الثمين ومن جملة ما فيها 
+            <pb n="403a" ed="#F"/>
+            أزيار تعرف بالحسرات وهي مملوءة من 
+            <app>
+                <lem wit="#A #B">سبائك</lem>
+                <rdg wit="#D">سباياك</rdg>
+                <rdg wit="#E #F">سبايات</rdg>
+            </app>
+            الذهب لا يعرف لها قيمة وأن 
+            <placeName corresp="#Qalʿat_al-Dumluwa">هذه القلعة</placeName>
+            غلب عليها عمّه وملكها لولده الملقب 
+            <persName corresp="#Zāhir">بالظاهر</persName>
+            وهو مقيم بها وأن العسكر إذا دخل 
+            <placeName corresp="#Yemen">اليمن</placeName>
+            ونصَروه نزل على 
+            <placeName corresp="#Qalʿat_al-Dumluwa">القلعة</placeName>
+            بالعسكر 
+            <pb n="6a" ed="#B"/>
+            وتسلمها ويحمل جميع ما فيها من الأموال والجواهر إلى 
+            <persName corresp="#al-Nāṣir_Muḥammad_bn_Qalāwūn">السلطان</persName>
+            صحبة مُقدّم عسكره وآخر ما ضمّن في كتابه عشرة احمال ذهب وحمل جوهر وترفق بعد ذلك بسؤاله والنظر في 
+            <app>
+                <lem wit="#A #B #E #F">حاله</lem>
+                <rdg wit="#D">خاله</rdg>
+            </app>
+            وعرّض بذكر يَتمه ووحدته 
+            <app>
+                <lem wit="#A #B #D #F">ومخامرة</lem>
+                <rdg wit="#E">مخاميرة</rdg>
+            </app>
+            مماليك والده عليه وقلة ناصره منهم وصغر سنه
+        </p>
+        </div>
+        <div xml:id="AH725-004">
+            <head>ذِكْرُ نُسْخة كتاب المَلِك المُجاهِد إلىَ الملِك النَّاصِر</head>
+        <p xml:id="AH725-004-001">
+            بسم الله الرحمن الرحيم. 
+            <quote source="Quran">
+                ﴿إن تنصروا 
+                <app>
+                    <lem wit="#A #E #F">الله</lem>
+                    <rdg wit="#B #D">لله</rdg>
+                </app>
+                ينصركم ويثبت أقدامكم﴾
+            </quote>
+            ، يقبل الأرض وينهي أنه غير خاف عن العلوم الشريفة ما 
+            <app>
+                <lem wit="#A #B #D">تجرأت</lem>
+                <rdg wit="#E #F">جرأت</rdg>
+            </app>
+            <app>
+                <lem wit="#A #B">به يد</lem>
+                <rdg wit="#D #E">بديد</rdg>
+                <rdg wit="#F">يرير</rdg>
+            </app>
+            العُدوان، 
+            <app>
+                <lem wit="#A #B #D #F">وتركت</lem>
+                <rdg wit="#E">وتركب</rdg>
+            </app>
+            أعمال اليمن لا أمن ولا أمان، 
+            <app>
+                <lem wit="#A #B #F">واُسْفرت</lem>
+                <rdg wit="#D #E">واسفرف</rdg>
+            </app>
+            عن
+            <app>
+                <lem wit="#A #B #D">قناع العدد</lem>
+                <rdg wit="#E #F">قباع العذر</rdg>
+            </app>
+        </p>
+        </div>
+    </body>
+    <back>
+        <listPerson>
+            <person xml:id="al-Nāṣir_Muḥammad_bn_Qalāwūn">
+            <persName>الناصر محمد بن قلاوون </persName>
+            <idno type="wikidata">Q293505</idno>
+            <idno type="EI_DOI">https://doi.org/10.1163/1573-3912_islam_COM_0852</idno>
+            <note>Aʿyān al-ʿAṣr 5-73</note>
+            </person>
+            <person xml:id="al-Mustakfī_bi-llāh_al-ʿAbbāsī">
+            <persName>المستكفي بالله العباسي </persName>
+            <note>Aʿyān al-ʿAṣr 2-419</note>
+            </person>
+            <person xml:id="Sayf_al-Dīn_Dankiz">
+            <persName>سيف الدين دنكز </persName>
+            <idno type="wikidata">Q1316573</idno>
+            <idno type="EI_DOI">https://doi.org/10.1163/1573-3912_islam_COM_1168</idno>
+            <note>Aʿyān al-ʿAṣr 2-116</note>
+            </person>
+            <person xml:id="ʿAlāʾ_al-Dīn_Alṭunbuğā_al-Ḥājib">
+            <persName>علاء الدين ألطنبغا الحاجب </persName>
+            <note>Aʿyān al-ʿAṣr 1-600</note>
+            </person>
+            <person xml:id="Sayf_al-Dīn_Aytamiš">
+            <persName>سيف الدين أيتمش </persName>
+            <note>Aʿyān al-ʿAṣr 1-648</note>
+            </person>
+            <person xml:id="Abū_Saʿīd_bn_Ḫarbandā">
+            <persName>أبي سعيد بن خربندا </persName>
+            <idno type="wikidata">Q335301</idno>
+            <idno type="EI_DOI">https://doi.org/10.1163/1573-3912_ei3_COM_30826</idno>
+            <note>Aʿyān al-ʿAṣr 2-68</note>
+            </person>
+            <person xml:id="Šihāb_al-Dīn_Qaraṭāy">
+            <persName>شهاب الدين قرطاي </persName>
+            <note>Aʿyān al-ʿAṣr 4-101</note>
+            </person>
+        </listPerson>
+        <listPlace>
+            <place xml:id="al-Ḥijāz">
+            <placeName>الحجاز</placeName>
+            <idno type="EI_DOI">https://doi.org/10.1163/1573-3912_islam_SIM_2857</idno>
+            </place>
+            <place xml:id="Makka">
+            <placeName>مكة</placeName>
+            <idno type="EI_DOI">https://doi.org/10.1163/1573-3912_islam_COM_0638</idno>
+            </place>
+            <place xml:id="Rābiğ">
+            <placeName>رابغ</placeName>
+            <idno type="EI_DOI">https://doi.org/10.1163/1573-3912_islam_SIM_6162</idno>
+            </place>
+        </listPlace>
+    </back>
+</text>
+</TEI>
